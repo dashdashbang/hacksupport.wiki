@@ -10,9 +10,9 @@ Download and extract [extra modules](https://github.com/itseez/opencv_contrib).
 
 ```
 
-$> mkdir build
+mkdir build
 
-$> cd build
+cd build
 
 ```
 
@@ -24,11 +24,11 @@ Below commands were tested on a PC with Intel graphics (HD 4400). Building the o
 
 ```
 
-$> cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-master/modules -D WITH_CUDA=OFF -D BUILD_opencv_aruco=OFF ../opencv-3.1.0/
+cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-master/modules -D WITH_CUDA=OFF -D BUILD_opencv_aruco=OFF ../opencv-3.1.0/
 
-$> make -j7
+make -j7
 
-$> sudo make install
+sudo make install
 
 ```
 
@@ -36,11 +36,11 @@ $> sudo make install
 
 ```
 
-$> cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-master/modules -D CUDA_ARCH_BIN=3.2 -D CUDA_ARCH_PTX=3.2 ../opencv-3.0.0/
+cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-master/modules -D CUDA_ARCH_BIN=3.2 -D CUDA_ARCH_PTX=3.2 ../opencv-3.0.0/
 
-$> make -j3
+make -j3
 
-$> sudo make install
+sudo make install
 
 ```
 
@@ -58,7 +58,7 @@ Add the equivalent of this to your .bashrc.
 
 ```
 
-$> export PYTHONPATH=$PYTHONPATH:~/opencv3_with_extra_modules/build/lib
+export PYTHONPATH=$PYTHONPATH:~/opencv3_with_extra_modules/build/lib
 
 ```
 
