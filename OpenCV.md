@@ -2,9 +2,19 @@
 
 There are many ways to install OpenCV. This one is not necessarily the easiest one for your purpose.
 
-Download OpenCV sources, [from here](https://github.com/Itseez/opencv/archive/3.1.0.zip) at time of writing.
+Using one and the same folder as working directory, perform the steps below.
 
-[Download extra modules](https://github.com/itseez/opencv_contrib)
+Download and extract OpenCV sources, [from here](https://github.com/Itseez/opencv/archive/3.1.0.zip) at time of writing.
+
+Download and extract [extra modules](https://github.com/itseez/opencv_contrib)
+
+```
+
+$> mkdir build
+
+$> cd build
+
+```
 
 If you want to save diskspace (this is quite a beefy install), you can exclude specific OpenCV modules (not included in this guide).
 
