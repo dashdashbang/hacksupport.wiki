@@ -1,4 +1,4 @@
-# My Markdown compiler
+# Matze's Markdown compiler
 
 Download markdown_compiler.zip from [this repo](https://github.com/dashdashbang/hacksupport).
 
