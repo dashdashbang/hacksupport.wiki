@@ -1,1 +1,1 @@
-TODO: collaborative editing; package "todonotes", PDF/LaTeX diffs, Overleaf, etc.
+TODO: collaborative editing; package "todonotes" (and how to use it properly), PDF/LaTeX diffs, Overleaf, etc.
