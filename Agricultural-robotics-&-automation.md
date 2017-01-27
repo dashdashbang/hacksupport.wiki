@@ -1,0 +1,2 @@
+* Watching [past webinars of the IEEE RAS TC on Agricultural Robotics & Automation](http://www.fieldrobot.com/ieeeras/Events.html).
+* Joining the [Field Robot Event mailing list](http://www.freelists.org/list/fre).
