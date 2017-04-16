@@ -23,3 +23,9 @@ cmake -DOPENCV_EXTRA_MODULES_PATH=../opencv_contrib-3.1.0/modules -Wno-dev -D WI
 * To use the installation from your C++ program, run `export OpenCV_DIR=~/opencv/build` or add this option to your _.bashrc_.
 * To use the Python bindings, run `export PYTHONPATH=$PYTHONPATH:~/opencv/build/lib` or add this option to your _.bashrc_.
 * It may be necessary to deactivate the path to your previous OpenCV installation. I used `sudo apt-get remove python-opencv` to uninstall it completely.
+* Here is a minimal Python example, to see if your installation worked.
+
+``` python
+import cv2
+help(cv2.xfeatures2d)
+```
