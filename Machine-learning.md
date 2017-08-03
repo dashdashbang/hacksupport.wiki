@@ -11,9 +11,9 @@ Here is a selection of good and accessible machine learning material.
 
 This is what we use in [our course at Wageningen University](https://ssc.wur.nl/Handbook/Course/FTE-35306).
 
-* [Video lectures (scroll down)](http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/)
+* [Video lectures](http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/) (scroll down)
 * [Corresponding online course](http://statlearning.class.stanford.edu/)
-* [Corresponding book (free)](http://www-bcf.usc.edu/~gareth/ISL/)
+* [Corresponding book (free)](http://www-bcf.usc.edu/~gareth/ISL/) (download link: top right)
 * [Corresponding in-depth book (free)](http://statweb.stanford.edu/~tibs/ElemStatLearn/)
 
 ## Miscelaneous
